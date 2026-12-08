@@ -1,0 +1,20 @@
+{
+  "name": "revel",
+  "package": "revel",
+  "version": "1.0.0",
+  "title": "مكتبة revel — مكتبة revel للغة APL للغة APL",
+  "description": "مكتبة revel للغة APL. كلمات عربية للغة APL تلف حزمة revel.",
+  "entry": "revel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "revel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "revel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-revel"
+}
