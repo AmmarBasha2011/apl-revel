@@ -3,7 +3,7 @@
  "package": "revel",
  "version": "1.0.0",
  "title": "مكتبة revel للغة APL",
- "description": "مكتبة revel للغة APL. كلمات عربية للغة APL تلف حزمة revel.",
+ "description": "تزيين تطبيقات الطرفية بأسماء عربية: الألوان وأشرطة التقدّم.",
  "entry": "revel_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
